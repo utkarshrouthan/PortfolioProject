@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      body {
+        background-color: rgb(232, 232, 232);
+        font-family: Verdana, sans-serif;
+      }
+      
+      main {
+        flex: 1;
+        padding: 1em;
+      }      
+      header {
+        background-color: #8d8d8d;
+        color: white;
+        padding: 20px;
+        width: 100%;
+        text-align: center;
+      }
+      
+      h1 {
+        text-decoration: underline;
+        font-family: Verdana, sans-serif;
+      }
+      
+      nav {
+        gap: 1em;
+
+      }
+      
+      nav div {
+        padding: 0.5em 1em;
+      }
+      
+      #cabout {
+        background-color: rgba(117, 10, 10, 0.87);
+      }
+      
+      #cproject {
+        background-color: rgb(7, 110, 34);
+      }
+      
+      #ccontact {
+        background-color: rgb(63, 155, 3);
+      }
+      
+      a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      a:hover{
+        text-decoration: underline;
+      }
+      footer{
+        text-align: center;
+      }
+      article:hover{
+        background-color: #aaaaaa;
+      }
+      #about:hover{
+        background-color: #aaaaaa;
+      }
+      #contact:hover{
+        background-color: #aaaaaa;
+      }
+  </style>
+</head>
+<body>
+    <header>
+        <h1>Utkarsh Routhan</h1>
+    </header>
+    <nav>
+        <div id="cabout" ><a href="#about">About Me</a></div>
+        <div id="cproject"><a href="#projects">Projects</a></div>
+        <div id="ccontact"><a href="#contact">Contact</a></div>
+    </nav>
+    <main>
+        <br>
+        <section id="about">
+        <h2>About Me</h2>
+        <p>
+        Hello I'm Utkarsh Routhan, i want to use this platform to showcase my projects I've done till now
+        </p>
+        </section>
+
+        <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>
+                <article>
+                    <h3>Attendence Marking System</h3>
+                    <p>A program that helps teachers record and mantain the Attendence rocord of the students</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                <h3>Basic Compiler</h3>
+                <p>Shows the basic functioning of a compiler and shows the different phases of compiler and also shows its representation using a moore machine</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                <h3>Employee Management System</h3>
+                <p>A multi page application that allows the user to make, access and manipulate the records of employees</p>
+                </article>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Details</h2>
+      <p>Email: routhanutkarsh@gmail.com</p>
+      <p>Phone: 989708XXXX</p>
+    </section>
+  </main>
+
+  <footer>
+    Made by Utkarsh Routhan
+  </footer>
+</body>
+</html>
